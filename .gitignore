@@ -1,13 +1,8 @@
-# Hugo generated output and cache
 public/
 resources/
 .hugo_build.lock
 
-# Editor and OS files
-.DS_Store
-.vscode/
-.idea/
-
-# Secrets
 .env
 .env.*
+*.kate-swp
+*.swp

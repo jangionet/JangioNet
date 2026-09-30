@@ -6,8 +6,9 @@ document.addEventListener("DOMContentLoaded", async () => {
     }
 
     const currentPath = window.location.pathname;
-
-    const isSinglePost = currentPath.startsWith("/posts/");
+    const isSinglePost =
+    currentPath.startsWith("/posts/") &&
+    currentPath !== "/posts/";
 
     const setCount = (path, views) => {
         document
@@ -17,22 +18,59 @@ document.addEventListener("DOMContentLoaded", async () => {
         });
     };
 
+    const getViews = async (path) => {
+        const response = await fetch(
+            `/api/views?path=${encodeURIComponent(path)}`
+        );
+
+        if (!response.ok) {
+            throw new Error(`Could not load views: ${response.status}`);
+        }
+
+        return response.json();
+    };
+
+    const countView = async (path) => {
+        const response = await fetch("/api/views", {
+            method: "POST",
+            headers: {
+                "Content-Type": "application/json"
+            },
+            body: JSON.stringify({ path })
+        });
+
+        if (!response.ok) {
+            throw new Error(`Could not count view: ${response.status}`);
+        }
+
+        return response.json();
+    };
+
     try {
         if (isSinglePost) {
-            const response = await fetch("/api/views", {
-                method: "POST",
-                headers: {
-                    "Content-Type": "application/json"
-                },
-                body: JSON.stringify({ path: currentPath })
-            });
+            const initialData = await getViews(currentPath);
+            setCount(initialData.path, initialData.views);
 
-            if (!response.ok) {
-                throw new Error(`View counter request failed: ${response.status}`);
+            const sessionKey = `view-counted:${currentPath}`;
+
+            if (sessionStorage.getItem(sessionKey)) {
+                return;
             }
 
-            const data = await response.json();
-            setCount(data.path, data.views);
+            setTimeout(async () => {
+                try {
+                    if (document.visibilityState !== "visible") {
+                        return;
+                    }
+
+                    const data = await countView(currentPath);
+                    sessionStorage.setItem(sessionKey, "true");
+                    setCount(data.path, data.views);
+                } catch (error) {
+                    console.warn("Unable to count this post view.", error);
+                }
+            }, 10_000);
+
             return;
         }
 
@@ -44,15 +82,7 @@ document.addEventListener("DOMContentLoaded", async () => {
                     return;
                 }
 
-                const response = await fetch(
-                    `/api/views?path=${encodeURIComponent(path)}`
-                );
-
-                if (!response.ok) {
-                    return;
-                }
-
-                const data = await response.json();
+                const data = await getViews(path);
                 setCount(data.path, data.views);
             })
         );

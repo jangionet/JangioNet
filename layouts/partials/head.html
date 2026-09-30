@@ -3,8 +3,10 @@
 {{ $layout := resources.Get "css/layout.css" }}
 {{ $components := resources.Get "css/components.css" }}
 {{ $articles := resources.Get "css/articles.css" }}
+{{ $main := resources.Get "css/main.css" }}
 
-{{ $styleFiles := slice $base $header $layout $components $articles }}
+
+{{ $styleFiles := slice $base $header $layout $components $articles $main }}
 {{ $style := $styleFiles | resources.Concat "css/bundle.css" }}
 
 {{ if hugo.IsProduction }}
