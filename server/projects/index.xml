@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Projects on jangio.net</title>
+		<link>https://www.jangio.net/projects/</link>
+		<description>Recent content in Projects on jangio.net</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 25 Sep 2026 09:00:00 -0300</lastBuildDate>
+		
+			<atom:link href="https://www.jangio.net/projects/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>JangioNet</title>
+				<link>https://www.jangio.net/projects/testproject1-copy-copy-copy/</link>
+				<pubDate>Fri, 25 Sep 2026 09:00:00 -0300</pubDate>
+				<guid>https://www.jangio.net/projects/testproject1-copy-copy-copy/</guid>
+				<description>&lt;p&gt;test&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>JangioNet</title>
+				<link>https://www.jangio.net/projects/testproject1-copy-copy/</link>
+				<pubDate>Fri, 25 Sep 2026 09:00:00 -0300</pubDate>
+				<guid>https://www.jangio.net/projects/testproject1-copy-copy/</guid>
+				<description>&lt;p&gt;test&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>JangioNet</title>
+				<link>https://www.jangio.net/projects/testproject1-copy/</link>
+				<pubDate>Fri, 25 Sep 2026 09:00:00 -0300</pubDate>
+				<guid>https://www.jangio.net/projects/testproject1-copy/</guid>
+				<description>&lt;p&gt;test&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>JangioNet</title>
+				<link>https://www.jangio.net/projects/testproject1/</link>
+				<pubDate>Fri, 25 Sep 2026 09:00:00 -0300</pubDate>
+				<guid>https://www.jangio.net/projects/testproject1/</guid>
+				<description>&lt;p&gt;test&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

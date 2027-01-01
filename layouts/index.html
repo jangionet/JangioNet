@@ -1,5 +1,5 @@
 {{ define "main" }}
-  <main class="blog-layout">
+  <div class="blog-layout">
     <section class="post-feed" aria-labelledby="latest-posts" id="post-feed">
       <section class="post-sort">
         <label for="sort-posts">Sort posts:</label>
@@ -67,11 +67,9 @@
                 {{ $p.Date.Format site.Params.dateFormat }}
               </time>
 
-              <span class="post-meta-separator" aria-hidden="true">·</span>
-
             <span class="post-views">
               <span aria-hidden="true">/</span>
-              <span class="view-count" data-post="{{ $p.RelPermalink }}">0</span>
+              <span class="view-count" data-post="{{ $p.RelPermalink }}">-</span>
               <span>views</span>
             </span>
             </p>
@@ -109,7 +107,7 @@
     </a>
   </li>
 
-  {{ range hugo.Data.categories }}
+  {{ range hugo.Data.categories.categories }}
     {{ $category := . }}
     {{ $term := index site.Taxonomies.categories $category.slug }}
     {{ $count := 0 }}
@@ -131,5 +129,5 @@
 </ul>
       </section>
     </aside>
-  </main>
+  </div>
 {{ end }}

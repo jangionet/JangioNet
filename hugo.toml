@@ -34,3 +34,6 @@ name = "About"
 identifier = "about"
 pageRef = "/about"
 weight = 4
+
+[outputs]
+home = ["HTML", "RSS", "JSON"]

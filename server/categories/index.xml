@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Categories on jangio.net</title>
+		<link>https://www.jangio.net/categories/</link>
+		<description>Recent content in Categories on jangio.net</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 25 Sep 2026 11:39:57 -0300</lastBuildDate>
+		
+			<atom:link href="https://www.jangio.net/categories/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Others</title>
+				<link>https://www.jangio.net/categories/others/</link>
+				<pubDate>Fri, 25 Sep 2026 11:39:57 -0300</pubDate>
+				<guid>https://www.jangio.net/categories/others/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Test Category</title>
+				<link>https://www.jangio.net/categories/test-category/</link>
+				<pubDate>Thu, 24 Sep 2026 18:16:00 -0300</pubDate>
+				<guid>https://www.jangio.net/categories/test-category/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Hardware</title>
+				<link>https://www.jangio.net/categories/hardware/</link>
+				<pubDate>Thu, 24 Sep 2026 00:00:00 +0000</pubDate>
+				<guid>https://www.jangio.net/categories/hardware/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Linux</title>
+				<link>https://www.jangio.net/categories/linux/</link>
+				<pubDate>Thu, 24 Sep 2026 00:00:00 +0000</pubDate>
+				<guid>https://www.jangio.net/categories/linux/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Projects</title>
+				<link>https://www.jangio.net/categories/projects/</link>
+				<pubDate>Wed, 23 Sep 2026 17:39:57 -0300</pubDate>
+				<guid>https://www.jangio.net/categories/projects/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Photography</title>
+				<link>https://www.jangio.net/categories/photography/</link>
+				<pubDate>Wed, 23 Sep 2026 16:39:57 -0300</pubDate>
+				<guid>https://www.jangio.net/categories/photography/</guid>
+				<description></description>
+			</item>
+	</channel>
+</rss>

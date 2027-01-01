@@ -1,18 +1,50 @@
 {{ define "main" }}
-  <main class="section-page">
+<div class="blog-layout">
+  <section class="post-feed">
     <h1>{{ .Title }}</h1>
 
     <ul class="post-list">
       {{ range .Pages.ByDate.Reverse }}
-        <li>
-          <a href="{{ .RelPermalink }}">{{ .Title }}</a>
-          <small class="post-meta">
-            – <time datetime="{{ .Date.Format "2006-01-02" }}">
-              {{ .Date.Format site.Params.dateFormat }}
-            </time>
-          </small>
-        </li>
+      <li>
+        <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+        <small class="post-meta">
+          –
+          <time datetime="{{ .Date.Format "2006-01-02" }}">
+            {{ .Date.Format site.Params.dateFormat }}
+          </time>
+        </small>
+      </li>
       {{ end }}
     </ul>
-  </main>
+  </section>
+
+
+
+    <section class="sidebar-box">
+      <h2>Categories</h2>
+
+      <ul class="taxonomy-list">
+        <li>
+          <a href="/?category=all" data-category="all">All posts</a>
+        </li>
+
+        {{ range hugo.Data.categories.categories }}
+        {{ $category := . }}
+        {{ $term := index site.Taxonomies.categories $category.slug }}
+        {{ $count := 0 }}
+
+        {{ with $term }}
+          {{ $count = .Count }}
+        {{ end }}
+
+        <li>
+          <a href="/?category={{ $category.slug }}" data-category="{{ $category.slug }}">
+            {{ $category.name }}
+          </a>
+          <span class="count">({{ $count }})</span>
+        </li>
+        {{ end }}
+      </ul>
+    </section>
+</div>
 {{ end }}

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Hardware on jangio.net</title>
+		<link>https://www.jangio.net/categories/hardware/</link>
+		<description>Recent content in Hardware on jangio.net</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 24 Sep 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.jangio.net/categories/hardware/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>P3</title>
+				<link>https://www.jangio.net/posts/p3/</link>
+				<pubDate>Thu, 24 Sep 2026 00:00:00 +0000</pubDate>
+				<guid>https://www.jangio.net/posts/p3/</guid>
+				<description>&lt;p&gt;Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus scelerisque volutpat purus, vitae accumsan eros suscipit sit amet. Donec non molestie tellus. Curabitur viverra ipsum id porttitor sagittis. Aliquam ultricies, nibh et elementum ultrices, augue quam dapibus diam, a aliquam erat libero et sapien. Vivamus vitae leo quis magna tristique euismod nec eget nibh. Nullam odio lectus, finibus nec nunc at, faucibus vehicula quam. Sed sed venenatis leo. Ut dapibus venenatis aliquet. Vivamus mollis felis id massa malesuada tristique. Vivamus ut velit euismod, ornare enim nec, auctor tellus. Aenean lacinia, quam dictum tincidunt pharetra, diam arcu bibendum neque, eu dapibus dolor ipsum eu enim. In hac habitasse platea dictumst.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>P2</title>
+				<link>https://www.jangio.net/posts/p2/</link>
+				<pubDate>Wed, 23 Sep 2026 17:39:57 -0300</pubDate>
+				<guid>https://www.jangio.net/posts/p2/</guid>
+				<description>&lt;p&gt;Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus scelerisque volutpat purus, vitae accumsan eros suscipit sit amet. Donec non molestie tellus. Curabitur viverra ipsum id porttitor sagittis. Aliquam ultricies, nibh et elementum ultrices, augue quam dapibus diam, a aliquam erat libero et sapien. Vivamus vitae leo quis magna tristique euismod nec eget nibh. Nullam odio lectus, finibus nec nunc at, faucibus vehicula quam. Sed sed venenatis leo. Ut dapibus venenatis aliquet. Vivamus mollis felis id massa malesuada tristique. Vivamus ut velit euismod, ornare enim nec, auctor tellus. Aenean lacinia, quam dictum tincidunt pharetra, diam arcu bibendum neque, eu dapibus dolor ipsum eu enim. In hac habitasse platea dictumst.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>P1</title>
+				<link>https://www.jangio.net/posts/p1/</link>
+				<pubDate>Wed, 23 Sep 2026 16:39:57 -0300</pubDate>
+				<guid>https://www.jangio.net/posts/p1/</guid>
+				<description>&lt;p&gt;Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus scelerisque volutpat purus, vitae accumsan eros suscipit sit amet. Donec non molestie tellus. Curabitur viverra ipsum id porttitor sagittis. Aliquam ultricies, nibh et elementum ultrices, augue quam dapibus diam, a aliquam erat libero et sapien. Vivamus vitae leo quis magna tristique euismod nec eget nibh. Nullam odio lectus, finibus nec nunc at, faucibus vehicula quam. Sed sed venenatis leo. Ut dapibus venenatis aliquet. Vivamus mollis felis id massa malesuada tristique. Vivamus ut velit euismod, ornare enim nec, auctor tellus. Aenean lacinia, quam dictum tincidunt pharetra, diam arcu bibendum neque, eu dapibus dolor ipsum eu enim. In hac habitasse platea dictumst.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

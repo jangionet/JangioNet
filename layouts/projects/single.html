@@ -1,0 +1,31 @@
+{{ define "main" }}
+<article class="article-page">
+  <a class="back-link" href="/projects/">← Back to Projects</a>
+
+  <h1>{{ .Title }}</h1>
+
+  {{ with .Date }}
+  <p class="post-meta">
+    <time datetime="{{ .Format "2006-01-02" }}">
+      {{ .Format site.Params.dateFormat }}
+    </time>
+  </p>
+  {{ end }}
+
+  {{ with .Params.thumbnail }}
+  <img class="project-hero" src="{{ . }}" alt="{{ $.Title }}">
+  {{ end }}
+
+  <div class="project-content">
+    {{ .Content }}
+  </div>
+
+  {{ with .Params.tags }}
+  <div class="project-tags">
+    {{ range . }}
+    <span>{{ . }}</span>
+    {{ end }}
+  </div>
+  {{ end }}
+</article>
+{{ end }}

@@ -8,15 +8,19 @@
       content="{{ with .Description }}{{ . }}{{ else }}{{ .Site.Params.description }}{{ end }}"
     />
     <title>
-      {{ if .IsHome }} {{ .Site.Title }} {{ else }} {{ .Title }} | {{
-      .Site.Title }} {{ end }}
+      {{ if .IsHome }} {{ .Site.Title }} {{ else }} {{ .Title }} | {{ .Site.Title }} {{ end }}
     </title>
 
     {{ partial "head.html" . }}
   </head>
 
   <body>
-    {{ partial "header.html" . }} {{ block "main" . }}{{ end }} {{ partial
-    "footer.html" . }}
+    {{ partial "header.html" . }}
+
+    <main>
+      {{ block "main" . }}{{ end }}
+    </main>
+
+    {{ partial "footer.html" . }}
   </body>
 </html>

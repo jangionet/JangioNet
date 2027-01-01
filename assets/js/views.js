@@ -14,7 +14,9 @@ document.addEventListener("DOMContentLoaded", async () => {
         document
         .querySelectorAll(`.view-count[data-post="${CSS.escape(path)}"]`)
         .forEach((counter) => {
-            counter.textContent = String(views);
+            if (views > 0) {
+                counter.textContent = String(views);
+            }
         });
     };
 

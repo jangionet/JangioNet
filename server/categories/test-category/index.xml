@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Test Category on jangio.net</title>
+		<link>https://www.jangio.net/categories/test-category/</link>
+		<description>Recent content in Test Category on jangio.net</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 24 Sep 2026 18:16:00 -0300</lastBuildDate>
+		
+			<atom:link href="https://www.jangio.net/categories/test-category/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>test post 4</title>
+				<link>https://www.jangio.net/posts/test-post-4/</link>
+				<pubDate>Thu, 24 Sep 2026 18:16:00 -0300</pubDate>
+				<guid>https://www.jangio.net/posts/test-post-4/</guid>
+				<description>&lt;p&gt;very fun post&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

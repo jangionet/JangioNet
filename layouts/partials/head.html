@@ -80,3 +80,18 @@
     <script src="{{ $script.RelPermalink }}" defer></script>
   {{ end }}
 {{ end }}
+
+{{ with resources.Get "js/header-search.js" }}
+  {{ $script := . }}
+  {{ if hugo.IsProduction }}
+    {{ $script = $script | minify | fingerprint }}
+    <script
+      src="{{ $script.RelPermalink }}"
+      integrity="{{ $script.Data.Integrity }}"
+      crossorigin="anonymous"
+      defer
+    ></script>
+  {{ else }}
+    <script src="{{ $script.RelPermalink }}" defer></script>
+  {{ end }}
+{{ end }}

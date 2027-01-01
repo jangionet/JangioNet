@@ -1,19 +1,20 @@
+categories:
 - name: Hardware
   slug: hardware
-  description: Motherboards, coolers, and PC upgrades.
+  description: Mosty computer hardware.
 
 - name: Linux
   slug: linux
-  description: Linux distributions, desktop setups, servers, and software.
+  description: Linux Related stuff.
 
 - name: Photography
   slug: photography
-  description: Cameras, lenses, photo editing, and photo projects.
+  description: Camera and lenses repair.
 
 - name: Projects
   slug: projects
-  description: Personal experiments, builds, and long-term projects.
+  description: Personal projects, builds.
 
 - name: Others
   slug: others
-  description: Everything that does not fit another category.
+  description: Everything that doesn't fit in another category.
